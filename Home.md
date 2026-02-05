@@ -1,1 +1,14 @@
-Welcome to the MP_202610_G81_E4_Back wiki!
+# MODELOS DE PROGRAMACION
+**Repositorio:** https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back
+## Información del equipo:
+**Lider:**
+
+**Integrantes:**
+| Nombre | Codigo | Correo |
+| ------ | ------ | ------ |
+| Lopez Guerrero Juliana Sofia  | 20241020001 | juslopezg@udistrital.edu.co  |
+|   |   |   |
+|  |   |  |
+|   |   |  |
+
+## Entregas:
