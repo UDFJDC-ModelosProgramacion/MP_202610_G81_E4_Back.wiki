@@ -7,7 +7,7 @@
 | Nombre | Codigo | Correo |
 | ------ | ------ | ------ |
 | Lopez Guerrero Juliana Sofia  | 20241020001 | juslopezg@udistrital.edu.co  |
-|   |   |   |
+| Javier Rodríguez Rincón | 20231020172 | jrodriguezr@udistrital.edu.co |
 |  |   |  |
 |   |   |  |
 
