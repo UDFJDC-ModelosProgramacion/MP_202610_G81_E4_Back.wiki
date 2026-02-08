@@ -3,6 +3,20 @@
 ## Información del equipo:
 **Lider:**
 
+**Reglas Del Grupo:**
+
+**Participación obligatoria:**
+Todos los integrantes del equipo deben participar activamente en cada ejercicio, taller o entregable. Sin excepción, cada miembro debe aportar al menos una parte del trabajo, independientemente de su tamaño o complejidad. No se aceptan entregas en las que algún integrante no haya contribuido de manera directa.
+
+**Apoyo y compensación por excepciones:**
+En caso de presentarse una calamidad, atraso o problema justificado que sea comunicado oportunamente al equipo, los demás integrantes podrán cubrir la parte correspondiente del compañero afectado para cumplir con el entregable. Sin embargo, en el siguiente entregable, el integrante que fue cubierto deberá compensar el apoyo recibido, asumiendo un porcentaje adicional del trabajo de quienes lo ayudaron. Esta compensación podrá distribuirse según lo acuerde el equipo (entre todos, uno o varios compañeros).
+
+**Comunicación y acuerdos internos:**
+Toda situación especial, distribución de tareas, apoyos o compensaciones debe ser comunicada y acordada previamente entre los cuatro integrantes del equipo. Las decisiones se tomarán de manera consensuada y con respeto, priorizando el cumplimiento de los entregables y el aprendizaje conjunto.
+
+**Revisión y aval del entregable:**
+Todo ejercicio, taller o entregable debe ser revisado por el equipo antes de su entrega final. La entrega solo podrá realizarse cuando cuente con el aval de los cuatro integrantes o, en su defecto, de la mayoría del equipo, y exista acuerdo en que el contenido está completo y listo para ser presentado. Esta revisión tiene como objetivo asegurar que todos los integrantes conozcan y comprendan el contenido del trabajo. En caso de que algún miembro solicite cambios o detecte errores, estos deberán corregirse antes de realizar la entrega final.
+
 **Integrantes:**
 | Nombre | Codigo | Correo |
 | ------ | ------ | ------ |
