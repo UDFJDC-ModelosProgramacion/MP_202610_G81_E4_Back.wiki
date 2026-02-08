@@ -12,3 +12,6 @@
 ## Lucero Riaño Gómez: 
 ![image](https://github.com/user-attachments/assets/92cd2a15-8590-4201-b6ea-c44a0a4daffd)
 
+## Sebastian Castañeda Bello:
+<img width="1241" height="940" alt="image" src="https://github.com/user-attachments/assets/720e39f4-88b5-43ee-9b73-1736e5870539" />
+
