@@ -1,6 +1,9 @@
 # MODELOS DE PROGRAMACION
 **Repositorio:** https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back
 ## Información del equipo:
+
+**Nombre Del Equipo:** OptiSquat
+
 **Lider:**
 
 **Reglas Del Grupo:**
@@ -16,6 +19,9 @@ Toda situación especial, distribución de tareas, apoyos o compensaciones debe 
 
 **Revisión y aval del entregable:**
 Todo ejercicio, taller o entregable debe ser revisado por el equipo antes de su entrega final. La entrega solo podrá realizarse cuando cuente con el aval de los cuatro integrantes o, en su defecto, de la mayoría del equipo, y exista acuerdo en que el contenido está completo y listo para ser presentado. Esta revisión tiene como objetivo asegurar que todos los integrantes conozcan y comprendan el contenido del trabajo. En caso de que algún miembro solicite cambios o detecte errores, estos deberán corregirse antes de realizar la entrega final.
+
+**Asignación equitativa y rotativa de roles de trabajo:**
+ Las tareas de la asignatura se asignarán por rotación semanal de roles, de manera que cada integrante participe obligatoriamente en el análisis del problema, el desarrollo del modelo, la resolución y la explicación de resultados. Ningún miembro podrá repetir el mismo rol hasta que todos hayan pasado por él.
 
 **Integrantes:**
 | Nombre | Codigo | Correo |
