@@ -23,6 +23,12 @@ Todo ejercicio, taller o entregable debe ser revisado por el equipo antes de su 
 **Asignación equitativa y rotativa de roles de trabajo:**
  Las tareas de la asignatura se asignarán por rotación semanal de roles, de manera que cada integrante participe obligatoriamente en el análisis del problema, el desarrollo del modelo, la resolución y la explicación de resultados. Ningún miembro podrá repetir el mismo rol hasta que todos hayan pasado por él.
 
+**Respeto y resolución interna de conflictos:**
+Las diferencias de opinión o problemas dentro del equipo deberán tratarse con respeto y de manera directa entre los integrantes. Antes de escalar cualquier situación a un tercero, el equipo deberá intentar resolverla internamente mediante el diálogo.
+
+**Documentación y claridad del trabajo:**
+Todo código, modelo o entregable debe estar debidamente organizado, comentado y documentado de forma básica, de manera que cualquier integrante del equipo pueda entenderlo, revisarlo o continuarlo si es necesario.
+
 **Integrantes:**
 | Nombre | Codigo | Correo |
 | ------ | ------ | ------ |
