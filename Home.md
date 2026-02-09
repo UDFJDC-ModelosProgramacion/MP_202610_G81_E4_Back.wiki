@@ -4,7 +4,7 @@
 
 **Nombre Del Equipo:** OptiSquat
 
-**Lider:**
+**Lider:** Lopez Guerrero Juliana Sofia
 
 **Reglas Del Grupo:**
 
