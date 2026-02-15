@@ -1,1 +1,1 @@
-Patron Strategy aplicado al proyecto de adopcion de mascotas
+Patron Strategy aplicado al proyecto de adopcion de mascotas.
