@@ -1,2 +1,1 @@
 Patron Strategy aplicado al proyecto de adopcion de mascotas
-99c71-90b890a2f1-5d0e6def6d-fb76fea7c3-1e42d14d6f-e99bd93f27-b28693ccaf-ec8c1a5bfb-06ed50f7fa-9e5cf6221e-a6e1cd345e-4adf7cdb97-3ba95fe5e7-64daa928eb-075414f59a-44a47ce09f-ef338
