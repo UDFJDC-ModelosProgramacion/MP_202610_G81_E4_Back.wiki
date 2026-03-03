@@ -37,4 +37,4 @@ Todo código, modelo o entregable debe estar debidamente organizado, comentado y
 | Sebastian Castañeda Bello  | 20241020028   | scastanedab@udistrital.edu.co  |
 | Lucero Riaño Gómez  |  20232020279 | dlrianog@udistrital.edu.co |
 
-## Entregas:
+**Entregas:** [Entregas](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back/wiki/Entregas)
