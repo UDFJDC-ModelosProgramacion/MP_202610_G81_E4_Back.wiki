@@ -6,4 +6,4 @@
 
 - [UML Strategy](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back/wiki/UML-Strategy)
 
--[Entidades](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back/wiki/Entidades)
+- [Entidades](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back/wiki/Entidades)
