@@ -1,1 +1,0 @@
-[Uml Strategy](url)
