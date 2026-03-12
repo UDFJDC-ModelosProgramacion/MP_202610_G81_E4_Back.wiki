@@ -32,9 +32,9 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdoption|  |
-| UpdateAdoption|  |
-| DeleteAdoption|  |
+| CreateAdoption| Mascota disponible |
+| UpdateAdoption| Cambiar estado de la mascota|
+| DeleteAdoption| Si termina el proceso de adopcion|
 ### - adoptionHistoryService():
 **Responsable:**
 | Métodos| Reglas |
@@ -88,30 +88,30 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateReview|  |
-| UpdateReview|  |
-| DeleteReview|  |
+| CreateReview| Calificación de 1-5 |
+| UpdateReview| Modificar comentario |
+| DeleteReview| Solo lo hara el autor/ administrador |
 ### - shelterService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateShelter|  |
-| UpdateShelter|  |
-| DeleteShelter|  |
+| CreateShelter| Datos obligatorios del refugio |
+| UpdateShelter| Modificar Datos |
+| DeleteShelter| Si no tiene mascotas/adoptantes |
 ### - shelterEventService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateShelterEvent|  |
-| UpdateShelterEvent|  |
-| DeleteShelterEvent|  |
+| CreateShelterEvent| Fechas validas   |
+| UpdateShelterEvent| Editar datos  |
+| DeleteShelterEvent| Si ta ocurrio el evento |
 ### - trialStayService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateTrialStay|  |
-| UpdateTrialStay|  |
-| DeleteTrialStay|  |
+| CreateTrialStay| Fechas validas |
+| UpdateTrialStay| Editar resultados |
+| DeleteTrialStay| Si no finalizo la prueba|
 ### - vaccinationRecordService():
 **Responsable:**
 | Métodos| Reglas |
