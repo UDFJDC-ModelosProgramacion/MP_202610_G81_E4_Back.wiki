@@ -39,3 +39,6 @@ Todo código, modelo o entregable debe estar debidamente organizado, comentado y
 
 **Entregas:** 
 - [Entregas](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E4_Back/wiki/Entregas)
+
+**Patrones**
+-[Patrones](url)
