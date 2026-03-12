@@ -118,7 +118,7 @@
 | Métodos| Reglas |
 | ------ | ------ |
 | CreateTrialStay| Trial Stay no null, startDate y endDate son obligatorias y adopción obligatoria |
-| UpdateTrialStay| Solo pueden consultar los trial stays existentes|
+| UpdateTrialStay| Solo pueden consultar los trial stays existentes y modificar los datos|
 | SearchTrialStay| Obtiene los periodos de las pruebas de la mascota con el id |
 | SearchTrialStays| Permitir listar todos los trialStays|
 | DeleteTrialStay| No se puede eliminar si tiene adopciones asociadas|
