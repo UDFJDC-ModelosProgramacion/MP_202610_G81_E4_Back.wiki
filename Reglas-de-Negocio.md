@@ -34,6 +34,8 @@
 | ------ | ------ |
 | CreateAdoption| Mascota disponible |
 | UpdateAdoption| Cambiar estado de la mascota|
+| SearchAdoption| Debe tener un id y ese no puede ser nulo|
+| SearchAdoptions|Mostar registros de todos los procesos de adopción|
 | DeleteAdoption| Si termina el proceso de adopcion|
 ### - adoptionHistoryService():
 **Responsable:**
@@ -90,6 +92,8 @@
 | ------ | ------ |
 | CreateReview| Calificación de 1-5 |
 | UpdateReview| Modificar comentario |
+| SearchReview| Se muestra el comentario con su id|
+| SearchReviews| Muestra todos los comentarios almacenados|
 | DeleteReview| Solo lo hara el autor/ administrador |
 ### - shelterService():
 **Responsable:** Juliana Sofia Lopez
@@ -97,6 +101,8 @@
 | ------ | ------ |
 | CreateShelter| Datos obligatorios del refugio |
 | UpdateShelter| Modificar Datos |
+| SearchShelter| Cambiar estado de la mascota|
+| SearchShelters| Muestra todos los refugios almacenados|
 | DeleteShelter| Si no tiene mascotas/adoptantes |
 ### - shelterEventService():
 **Responsable:** Juliana Sofia Lopez
@@ -104,6 +110,8 @@
 | ------ | ------ |
 | CreateShelterEvent| Fechas validas   |
 | UpdateShelterEvent| Editar datos  |
+| SearchShelterEvent| Mostrar los eventos registrados del refugio con el id|
+| SearchShelterEvents| Mostrar los eventos almacenados |
 | DeleteShelterEvent| Si ta ocurrio el evento |
 ### - trialStayService():
 **Responsable:** Juliana Sofia Lopez
@@ -111,6 +119,8 @@
 | ------ | ------ |
 | CreateTrialStay| Fechas validas |
 | UpdateTrialStay| Editar resultados |
+| SearchTrialStay| Obtiene los periodos de las pruebas de la mascota con el id |
+| SearchTrialStays| Muestra todos los periodos almacenados|
 | DeleteTrialStay| Si no finalizo la prueba|
 ### - vaccinationRecordService():
 **Responsable:**
