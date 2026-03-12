@@ -33,7 +33,7 @@
 | Métodos| Reglas |
 | ------ | ------ |
 | CreateAdoption| Mascota disponible |
-| UpdateAdoption| Cambiar estado de la mascota|
+| UpdateAdoption| Cambiar estado de la mascota con todos los datos de la misma|
 | SearchAdoption| Debe tener un id y ese no puede ser nulo|
 | SearchAdoptions|Mostar registros de todos los procesos de adopción|
 | DeleteAdoption| Si termina el proceso de adopcion|
