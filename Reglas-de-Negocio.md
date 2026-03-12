@@ -117,11 +117,11 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateTrialStay| Fechas validas |
-| UpdateTrialStay| Editar resultados |
+| CreateTrialStay| Trial Stay no null, startDate y endDate son obligatorias y adopción obligatoria |
+| UpdateTrialStay| Solo pueden consultar los trial stays existentes|
 | SearchTrialStay| Obtiene los periodos de las pruebas de la mascota con el id |
-| SearchTrialStays| Muestra todos los periodos almacenados|
-| DeleteTrialStay| Si no finalizo la prueba|
+| SearchTrialStays| Permitir listar todos los trialStays|
+| DeleteTrialStay| No se puede eliminar si tiene adopciones asociadas|
 ### - vaccinationRecordService():
 **Responsable:**
 | Métodos| Reglas |
