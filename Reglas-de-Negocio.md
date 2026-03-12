@@ -32,8 +32,8 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdoption| Mascota disponible |
-| UpdateAdoption| Cambiar estado de la mascota con todos los datos de la misma|
+| CreateAdoption| Mascota disponible con los datos de la misma|
+| UpdateAdoption| Cambiar estado de la mascota|
 | SearchAdoption| Debe tener un id y ese no puede ser nulo|
 | SearchAdoptions|Mostar registros de todos los procesos de adopción|
 | DeleteAdoption| Si termina el proceso de adopcion|
