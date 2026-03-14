@@ -42,19 +42,20 @@
 | SearchAdoptions|Mostar registros de todos los procesos de adopción|
 | DeleteAdoption| Si termina el proceso de adopcion|
 ### - adoptionHistoryService():
-**Responsable:**
+**Responsable:** Lucero Riaño Gómez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdoptionHistory|  |
-| UpdateAdoptionHistory|  |
-| DeleteAdoptionHistory|  |
+| CreateAdoptionHistory| No se puede crear un historial sin una adopcion asociada|
+| CreateAdoptionHistory| La razón no puede ser nula o vacía|
+| DeleteAdoptionHistory| No se puede eliminar un historial que no existe|
 ### - adoptionTrackingService():
-**Responsable:**
+**Responsable:** Lucero Riaño Gómez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdoptionTracking|  |
-| UpdateAdoptionTracking|  |
-| DeleteUserAdoptionTracking|  |
+| CreateAdoptionTracking| No se puede crear un seguimiento sin una adopcion asociada|
+| CreateAdoptionTracking| La frecuencia no puede ser nula o vacía|
+| UpdateAdoptionTracking| La fecha de próxima revisión no puede ser nula|
+| DeleteUserAdoptionTracking| No se puede eliminar un seguimiento que no existe|
 ### - adoptionRequestService():
 **Responsable:**  Sebastian Castañeda Bello
 | Métodos| Reglas |
@@ -65,12 +66,13 @@
 | DeleteAdoptionRequest| No se puede eliminar una solicitud de adopción que ya haya sido aprobada. |
 | DeleteAdoptionRequest| Solo el adoptante que creó la solicitud puede eliminarla mientras esté pendiente. |
 ### - devolutionService():
-**Responsable:**
+**Responsable:** Lucero Riaño Gómez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateDevolution|  |
-| UpdateDevolution|  |
-| DeleteDevolution|  |
+| CreateDevolution|No se puede crear una devolución sin una adopción asociada|
+| CreateDevolution|El motivo no puede ser nulo o vacío|
+| CreateDevolution|No puede existir más de una devolución para lamisma adopción|
+| DeleteDevolution|No se puede eliminar una devolución que no existe|
 ### - medicalEventService():
 **Responsable:**
 | Métodos| Reglas |
@@ -86,12 +88,13 @@
 | UpdateNotification|  |
 | DeleteNotification|  |
 ### - reportService():
-**Responsable:**
+**Responsable:** Lucero Riaño Gómez 
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateReport|  |
-| UpdateReport|  |
-| DeleteReport|  |
+| CreateReport|No se puede crear un reporte sin un refugio asociado|
+| CreateReport|El tipo de reporte no puede ser nulo o vacío|
+| CreateReport|La fecha de inicio no puede ser posterior a la fecha de fin|
+| DeleteReport|No se puede eliminar un reporte que no existe|
 ### - reviewService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
