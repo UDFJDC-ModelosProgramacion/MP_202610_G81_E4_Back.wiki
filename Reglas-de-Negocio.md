@@ -15,12 +15,16 @@
 | UpdateAdopter|  |
 | DeleteAdopter|  |
 ### - petService():
-**Responsable:**
+**Responsable:**  Sebastian Castañeda Bello
 | Métodos| Reglas |
 | ------ | ------ |
-| CreatePet|  |
-| UpdatePet|  |
-| DeletePet|  |
+| CreatePet| Una mascota solo puede registrarse si está asociada a un refugio existente. |
+| CreatePet| No se puede registrar dos mascotas con la misma información identificadora dentro del mismo refugio. |
+| CreatePet| Una mascota registrada debe quedar inicialmente disponible para adopción. |
+| UpdatePet| El estado de una mascota solo puede cambiar si el cambio es consistente con el proceso de adopción. |
+| UpdatePet| La información básica de la mascota puede actualizarse mientras la mascota esté registrada en el refugio. |
+| DeletePet| No se puede eliminar una mascota que tenga solicitudes de adopción registradas. |
+| DeletePet| No se puede eliminar una mascota que tenga eventos médicos registrados. |
 ### - messageService():
 **Responsable:**
 | Métodos| Reglas |
@@ -52,12 +56,14 @@
 | UpdateAdoptionTracking|  |
 | DeleteUserAdoptionTracking|  |
 ### - adoptionRequestService():
-**Responsable:**
+**Responsable:**  Sebastian Castañeda Bello
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdoptionRequest|  |
-| UpdateAdoptionRequest|  |
-| DeleteAdoptionRequest|  |
+| CreateAdoptionRequest| Un adoptante no puede crear múltiples solicitudes activas para la misma mascota. |
+| CreateAdoptionRequest| Solo se pueden crear solicitudes para mascotas que estén disponibles para adopción. |
+| UpdateAdoptionRequest| Una solicitud que ya fue aprobada o rechazada no puede volver a ser evaluada. |
+| DeleteAdoptionRequest| No se puede eliminar una solicitud de adopción que ya haya sido aprobada. |
+| DeleteAdoptionRequest| Solo el adoptante que creó la solicitud puede eliminarla mientras esté pendiente. |
 ### - devolutionService():
 **Responsable:**
 | Métodos| Reglas |
