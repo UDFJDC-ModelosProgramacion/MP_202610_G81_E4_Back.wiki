@@ -77,9 +77,13 @@
 **Responsable:**
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateMedicalEvent|  |
-| UpdateMedicalEvent|  |
-| DeleteMedicalEvent|  |
+| CreateMedicalEvent| Un evento médico solo puede registrarse para una mascota existente |
+| CreateMedicalEvent| Solo un veterinario registrado puede crear eventos médicos |
+| CreateMedicalEvent| Solo se pueden registrar eventos médicos que ya hayan ocurrido para la mascota |
+| UpdateMedicalEvent| Un evento médico solo puede actualizarse para corregir o complementar información clínica |
+| UpdateMedicalEvent| La mascota asociada al evento médico no puede modificarse después de creado |
+| DeleteMedicalEvent| No se puede eliminar un evento médico que forme parte del historial clínico |
+| DeleteMedicalEvent| Solo el veterinario responsable o el refugio pueden eliminar el evento |
 ### - notificationService():
 **Responsable:**
 | Métodos| Reglas |
@@ -132,19 +136,26 @@
 | SearchTrialStays| Permitir listar todos los trialStays|
 | DeleteTrialStay| No se puede eliminar si tiene adopciones asociadas|
 ### - vaccinationRecordService():
-**Responsable:**
+**Responsable:** Sebastian Castañeda Bello
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateVaccinationRecord|  |
-| UpdateVaccinationRecord|  |
-| DeleteVaccinationRecord|  |
+| CreateVaccinationRecord| Una mascota solo puede tener un único registro de vacunación. |
+| CreateVaccinationRecord| No se puede crear un registro de vacunación para una mascota que no exista en el sistema. |
+| CreateVaccinationRecord| El registro de vacunación debe crearse cuando la mascota es registrada en el sistema. |
+| UpdateVaccinationRecord| El registro de vacunación solo puede actualizarse mediante la adición o modificación de vacunas registradas. |
+| UpdateVaccinationRecord| Solo un veterinario puede actualizar el registro de vacunación de una mascota. |
+| DeleteVaccinationRecord| No se puede eliminar un registro de vacunación que tenga vacunas registradas. |
+| DeleteVaccinationRecord| No se puede eliminar el registro de vacunación mientras la mascota esté registrada en el sistema. |
 ### - vaccineService():
-**Responsable:**
+**Responsable:** Sebastian Castañeda Bello
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateVaccine|  |
-| UpdateVaccine|  |
-| DeleteVaccine|  |
+| CreateVaccine| Una vacuna solo puede registrarse si está asociada a un registro de vacunación existente. |
+| CreateVaccine| Solo un veterinario registrado puede aplicar y registrar una vacuna. |
+| CreateVaccine| No se puede registrar más de una vez la misma vacuna para la misma mascota en la misma fecha. |
+| UpdateVaccine| La fecha de la próxima aplicación debe ser posterior a la fecha de aplicación de la vacuna. |
+| DeleteVaccine| No se puede eliminar una vacuna que forme parte del historial de vacunación de una mascota. |
+| DeleteVaccine| Solo el veterinario que registró la vacuna o el refugio responsable puede eliminar el registro. |
 ### - vetterinarianService():
 **Responsable:**
 | Métodos| Reglas |
