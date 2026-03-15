@@ -74,7 +74,7 @@
 | CreateDevolution|No puede existir más de una devolución para lamisma adopción|
 | DeleteDevolution|No se puede eliminar una devolución que no existe|
 ### - medicalEventService():
-**Responsable:**
+**Responsable:** Sebastian Castañeda Bello
 | Métodos| Reglas |
 | ------ | ------ |
 | CreateMedicalEvent| Un evento médico solo puede registrarse para una mascota existente |
