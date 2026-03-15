@@ -121,11 +121,11 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateShelterEvent| Fechas validas   |
-| UpdateShelterEvent| Editar datos  |
+| CreateShelterEvent| Validar fechas validas   |
+| UpdateShelterEvent| Permitir editar datos del evento |
 | SearchShelterEvent| Mostrar los eventos registrados del refugio con el id|
 | SearchShelterEvents| Mostrar los eventos almacenados |
-| DeleteShelterEvent| Si ta ocurrio el evento |
+| DeleteShelterEvent| Si ya ocurrio el evento |
 ### - trialStayService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
