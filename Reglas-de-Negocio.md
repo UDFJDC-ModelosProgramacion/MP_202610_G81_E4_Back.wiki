@@ -103,7 +103,7 @@
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateReview| Calificación de 1-5 |
+| CreateReview| Se crea la reseña cuando tenga una calificacion de 1 a 5, esta no puede ser nula o vacio|
 | UpdateReview| Modificar comentario |
 | SearchReview| Se muestra el comentario con su id|
 | SearchReviews| Muestra todos los comentarios almacenados|
