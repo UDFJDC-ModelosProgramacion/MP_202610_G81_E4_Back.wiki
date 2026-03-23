@@ -1,19 +1,30 @@
 ### Reglas de Negocio 
 
 ### - userService():
-**Responsable:**
+**Responsable:**  Javier Rodríguez Rincón
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateUser|  |
-| UpdateUser|  |
-| DeleteUser|  |
+| CreateUser| Un usuario solo puede tener un correo electrónico. |
+| CreateUser| El correo electrónico debe tener un formato válido. |
+| CreateUser| Un usuario debe tener una contraseña de mínimo 8 caracteres. |
+| CreateUser| Un usuario debe tener un nombre, no puede ser null. |
+| UpdateUser| El cambio de la información del Usuario debe ser único. |
+| UpdateUser| No se puede actualizar por un correo o telefono existente. |
+| DeleteUser| Un usuario solo se puede eliminar si no tiene adopciones activas. |
+| DeleteUser| Un usuario solo se puede eliminar si no tiene mensajes pendientes. |
 ### - adopterService():
-**Responsable:**
+**Responsable:**  Javier Rodríguez Rincón
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateAdopter|  |
-| UpdateAdopter|  |
-| DeleteAdopter|  |
+| CreateAdopter| El adoptante debe tener una edad mínima de 18 años. |
+| CreateAdopter| El adoptante debe tener una dirección y tipo de vivienda válido. |
+| CreateAdopter| El adoptante debe heredar las validaciones de User. |
+| UpdateAdopter| No se puede cambiar el AdopterID. |
+| UpdateAdopter| Se debe validar la capacidad para nuevas mascotas. |
+| UpdateAdopter| Los atributos hasChildren y hasOtherPets son booleanos. |
+| DeleteAdopter| Solo se puede eliminar si no tiene adopciones pendientes. |
+| DeleteAdopter| Solo se puede eliminar si no tiene adopciones activas.  |
+| DeleteAdopter| Solo se puede eliminar si no tiene ningún periodo de prueba activo. |
 ### - petService():
 **Responsable:**  Sebastian Castañeda Bello
 | Métodos| Reglas |
@@ -26,12 +37,15 @@
 | DeletePet| No se puede eliminar una mascota que tenga solicitudes de adopción registradas. |
 | DeletePet| No se puede eliminar una mascota que tenga eventos médicos registrados. |
 ### - messageService():
-**Responsable:**
+**Responsable:**  Javier Rodríguez Rincón
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateMessage|  |
-| UpdateMessage|  |
-| DeleteMessage|  |
+| CreateMessage| El subject no puede ser vacío. |
+| CreateMessage| Debe contener máximo 1000 caracteres. |
+| CreateMessage| No se puede enviar mensajes a si mismo. |
+| UpdateMessage| Solo el sender puede editarse y dentro de los primeros 15 minutos, suponiendo que no haya sido leído. |
+| UpdateMessage| No se puede cambiar la persona que recibe el mensaje. |
+| DeleteMessage| Solo se puede eliminar por el sender y quedaría registro en la BD. |
 ### - adoptionService():
 **Responsable:** Juliana Sofia Lopez
 | Métodos| Reglas |
@@ -85,12 +99,13 @@
 | DeleteMedicalEvent| No se puede eliminar un evento médico que forme parte del historial clínico |
 | DeleteMedicalEvent| Solo el veterinario responsable o el refugio pueden eliminar el evento |
 ### - notificationService():
-**Responsable:**
+**Responsable:**  Javier Rodríguez Rincón
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateNotification|  |
-| UpdateNotification|  |
-| DeleteNotification|  |
+| CreateNotification| Para crear una notificación debe existir el usuario. |
+| CreateNotification| Debe ser un tipo de notificación válido. Mensaje no vacío. |
+| UpdateNotification| Solo se puede marcar como leída y no se puede cambiar el mensaje. |
+| DeleteNotification| Solo puede ser eliminada por el usuario propietario y debe ser >30 días. |
 ### - reportService():
 **Responsable:** Lucero Riaño Gómez 
 | Métodos| Reglas |
@@ -157,9 +172,15 @@
 | DeleteVaccine| No se puede eliminar una vacuna que forme parte del historial de vacunación de una mascota. |
 | DeleteVaccine| Solo el veterinario que registró la vacuna o el refugio responsable puede eliminar el registro. |
 ### - vetterinarianService():
-**Responsable:**
+**Responsable:**  Javier Rodríguez
 | Métodos| Reglas |
 | ------ | ------ |
-| CreateVetterinarian|  |
-| UpdateVetterinarian|  |
-| DeleteVetterinarian|  |
+| CreateVetterinarian| NewVeterinario debe tener una licencia profesional válida. |
+| CreateVetterinarian| Especialidad de lista predefinida. |
+| CreateVetterinarian| Debe tener asociado a un Shelter. |
+| CreateVetterinarian| Disponibilidad no vacía. |
+| UpdateVetterinarian| Imposibilidad para cambiar la primaryKey (VeterinarianID). |
+| UpdateVetterinarian| En caso de cambio de especialidad, debe ser por una válida. |
+| DeleteVetterinarian| Solo se puede eliminar un Veterinario en caso tal de no tener adopciones asignadas. |
+| DeleteVetterinarian| Solo se puede eliminar un Veterinario en caso tal de no tener un evento médico pendiente |
+| DeleteVetterinarian| Solo se puede eliminar un Veterinario si no tiene una vacuna programada |
