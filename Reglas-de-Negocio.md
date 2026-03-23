@@ -182,5 +182,5 @@
 | UpdateVetterinarian| Imposibilidad para cambiar la primaryKey (VeterinarianID). |
 | UpdateVetterinarian| En caso de cambio de especialidad, debe ser por una válida. |
 | DeleteVetterinarian| Solo se puede eliminar un Veterinario en caso tal de no tener adopciones asignadas. |
-| DeleteVetterinarian| Solo se puede eliminar un Veterinario en caso tal de no tener un evento médico pendiente |
-| DeleteVetterinarian| Solo se puede eliminar un Veterinario si no tiene una vacuna programada |
+| DeleteVetterinarian| Solo se puede eliminar un Veterinario en caso tal de no tener un evento médico pendiente. |
+| DeleteVetterinarian| Solo se puede eliminar un Veterinario si no tiene una vacuna programada. |
