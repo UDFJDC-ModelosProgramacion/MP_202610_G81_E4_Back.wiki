@@ -30,7 +30,7 @@ Las diferencias de opinión o problemas dentro del equipo deberán tratarse con 
 Todo código, modelo o entregable debe estar debidamente organizado, comentado y documentado de forma básica, de manera que cualquier integrante del equipo pueda entenderlo, revisarlo o continuarlo si es necesario.
 
 **Eliminación de alguno de los integrantes:**
-Sí alguno de los integrantes presenta inconvenientes con su entrega en el plazo acordado por el equipo en máximo dos oportunidades (sábado a media noche) y no presenta una justificación válida y aprobada por los deás compañeros, debe ser eliminado del equipo. En caso de la eliminación de alguno de los integrantes, el trabajo de dicho compañero debe ser repartido equitativamente entre los restantes.
+Sí alguno de los integrantes presenta inconvenientes con su entrega en el plazo acordado por el equipo en máximo dos oportunidades (sábado a media noche) y no presenta una justificación válida y aprobada por los demás compañeros, debe ser eliminado del equipo. En caso de la eliminación de alguno de los integrantes, el trabajo de dicho compañero debe ser repartido equitativamente entre los restantes.
 
 **Integrantes:**
 | Nombre | Codigo | Correo |
